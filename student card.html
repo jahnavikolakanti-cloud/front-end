@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            width: 350px;
+            background-color: white;
+            border: 2px solid #333;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+        }
+
+        h2 {
+            color: #660044;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Student Card</h2>
+
+        <p><strong>Name:</strong> K. Jahnavi</p>
+
+        <p><strong>Course:</strong> CSE-AIML</p>
+
+        <p><strong>Roll no:</strong> 2411CS020289</p>
+        
+        <p><strong>Section:</strong> Delta</p>
+
+
+        <button onclick="submitCard()">Submit</button>
+    </div>
+
+    <script>
+        function submitCard() {
+            alert("Student Card Submitted Successfully!");
+        }
+    </script>
+
+</body>
+</html>
