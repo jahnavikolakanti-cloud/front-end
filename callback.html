@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CALLBACK</h1>
+    <script>
+        function greet(name,callback){
+            output.innerHTML = "<p class='loading'>Loading....</p>";
+            setTimeout(function(){
+                callback("Hello"+ name + "! welcome to javaScript.");
+            },2000);
+        }
+        function callbackDemo(){
+            greet("Muskan",function(message){
+                output.innerHTML ="<p class='succes'>" + message + "</p>";
+            });
+        }
+    </script>
+</body>
+</html>
